@@ -1,0 +1,4 @@
+interface:
+  display_name: "T3 双模型协作"
+  short_description: "默认由主控推进并独立复核，指定 peer 时平级分工、主动纠偏"
+  default_prompt: "用 $t3-pair 双模型协作完成以下任务，复核方独立查证，发现实质问题就及时提醒主控。"
